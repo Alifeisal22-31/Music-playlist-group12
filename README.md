@@ -1,6 +1,6 @@
-# Group 12 - Music Playlist App
+# Group 12 - Music Playlist 
 
-A simple music playlist web app built with HTML, CSS and JavaScript.
+A simple music playlist web  built with HTML, CSS and JavaScript.
 It shows Kenyan songs, their duration, allows liking songs and reordering the playlist.
 
 ## Features
@@ -39,4 +39,8 @@ It shows Kenyan songs, their duration, allows liking songs and reordering the pl
 - `updateTotal()` uses `reduce()` to sum all durations.
 
 ## Group 12 Members
-- [Weka majina yenu hapa]
+- Feisal Ali
+- Paul Irungu
+- Lorena Terah
+- Malvin Muthoni
+- Hassan Mohamed
